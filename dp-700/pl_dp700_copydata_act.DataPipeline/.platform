@@ -1,0 +1,11 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/gitIntegration/platformProperties/2.0.0/schema.json",
+  "metadata": {
+    "type": "DataPipeline",
+    "displayName": "pl_dp700_copydata_act"
+  },
+  "config": {
+    "version": "2.0",
+    "logicalId": "6d30af1b-cb6d-8bf5-4dc1-9b2c09650d6a"
+  }
+}

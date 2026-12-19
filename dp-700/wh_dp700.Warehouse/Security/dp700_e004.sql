@@ -1,0 +1,5 @@
+CREATE SCHEMA [dp700_e004]
+    AUTHORIZATION [dbo];
+
+
+GO

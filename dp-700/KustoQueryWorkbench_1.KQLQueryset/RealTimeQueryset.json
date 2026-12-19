@@ -1,0 +1,22 @@
+{
+  "queryset": {
+    "version": "1.0.0",
+    "dataSources": [
+      {
+        "id": "d96acd94-fdfd-4be3-896f-ea3c20f42179",
+        "clusterUri": "",
+        "type": "Fabric",
+        "databaseItemId": "a6170d32-519a-92e7-4411-b9d68f4568a0"
+      }
+    ],
+    "tabs": [
+      {
+        "id": "78442820-b06c-4d64-a3de-a008f722d954",
+        "content": "//***********************************************************************************************************\n// Here are two articles to help you get started with KQL:\n// KQL reference guide - https://aka.ms/KQLguide\n// SQL - KQL conversions - https://aka.ms/sqlcheatsheet\n//***********************************************************************************************************\n\n// Use \"take\" to view a sample number of records in the table and check the data.\nassignments\n| take 100\n\n// See how many records are in the table.\nassignments\n| count\n\n// This query returns the number of ingestions per hour in the given table.\nassignments\n| summarize IngestionCount = count() by bin(ingestion_time(), 1h)\n\nassignments\n|project assignment_id, project_id, role, assigned_date\n|join kind= inner (projects) on $left.project_id == $right.project_id\n| sort by assignment_id asc \n\n\nassignments\n\nprojects\n\n\n",
+        "title": "Tab",
+        "dataSourceId": "d96acd94-fdfd-4be3-896f-ea3c20f42179"
+      }
+    ],
+    "querysetType": "Standalone"
+  }
+}

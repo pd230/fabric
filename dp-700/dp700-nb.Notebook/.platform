@@ -1,0 +1,11 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/gitIntegration/platformProperties/2.0.0/schema.json",
+  "metadata": {
+    "type": "Notebook",
+    "displayName": "dp700-nb"
+  },
+  "config": {
+    "version": "2.0",
+    "logicalId": "0eab0580-6b47-83ce-43e9-a4a61b5c6066"
+  }
+}

@@ -1,0 +1,12 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/gitIntegration/platformProperties/2.0.0/schema.json",
+  "metadata": {
+    "type": "Eventhouse",
+    "displayName": "eh_dp700",
+    "description": "eh_dp700"
+  },
+  "config": {
+    "version": "2.0",
+    "logicalId": "825903c7-e594-81a3-463c-fb9feccfe437"
+  }
+}
