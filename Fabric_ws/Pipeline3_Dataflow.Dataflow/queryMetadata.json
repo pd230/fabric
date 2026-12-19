@@ -1,0 +1,33 @@
+{
+  "formatVersion": "202502",
+  "computeEngineSettings": {
+    "allowModernEvaluationEngine": true
+  },
+  "name": "Pipeline3_Dataflow",
+  "queryGroups": [],
+  "documentLocale": "en-IN",
+  "queriesMetadata": {
+    "customers csv": {
+      "queryId": "9a589d89-22bd-42a2-ab59-5684af3c587b",
+      "queryName": "customers csv",
+      "loadEnabled": false
+    },
+    "customers csv_DataDestination": {
+      "queryId": "cae18733-156e-4500-aad7-8b02197b4b98",
+      "queryName": "customers csv_DataDestination",
+      "isHidden": true,
+      "loadEnabled": false
+    },
+    "orders csv": {
+      "queryId": "eff5203f-7eae-4d3b-8f83-231f3cb921dc",
+      "queryName": "orders csv"
+    }
+  },
+  "connections": [
+    {
+      "path": "Lakehouse",
+      "kind": "Lakehouse",
+      "connectionId": "{\"ClusterId\":\"270802de-6d0a-47ad-af4f-774478ff2e44\",\"DatasourceId\":\"3295fa5e-0db3-46c1-915a-8487f7d14bd3\"}"
+    }
+  ]
+}
